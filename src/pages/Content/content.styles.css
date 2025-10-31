@@ -1,0 +1,118 @@
+/* Explainx content UI */
+.explainx-fab {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483647;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #111827;
+  color: #ffffff;
+  font: 600 12px/1 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+.explainx-fab:hover {
+  background: #0b1220;
+}
+
+.explainx-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.explainx-overlay.hidden { display: none; }
+
+.explainx-modal {
+  width: min(900px, 90vw);
+  max-height: 80vh;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 20px 80px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.explainx-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.explainx-title {
+  font: 600 14px/1.4 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #111827;
+}
+
+.explainx-close {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  line-height: 1;
+  color: #6b7280;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.explainx-modal-body {
+  padding: 0;
+}
+
+.explainx-textarea {
+  width: 100%;
+  height: 50vh;
+  min-height: 280px;
+  resize: none;
+  border: none;
+  outline: none;
+  padding: 16px;
+  font: 400 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color: #111827;
+  background: #fafafa;
+  box-sizing: border-box;
+}
+
+.explainx-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.explainx-btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: #f3f4f6;
+  color: #111827;
+  font: 600 12px/1 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  cursor: pointer;
+}
+
+.explainx-btn.primary {
+  background: #111827;
+  color: #ffffff;
+}
+
+.explainx-btn.ghost {
+  background: transparent;
+}
+
+.explainx-btn:hover { filter: brightness(0.98); }
+
+.explainx-no-scroll { overflow: hidden !important; }
+
